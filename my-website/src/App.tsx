@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './App.css'
-import pitchVideo from './assets/EEVA - Scale AI Pitch Video.mp4';
+import pitchVideo from './assets/EEVA Pitch Video.mp4';
 import videoLeafBorder from './assets/video_leaf_border.svg';
 import eevaDoodle from './assets/eeva_doodle.svg';
 import pilotPricingArt from './assets/pilot_pricing.svg';
