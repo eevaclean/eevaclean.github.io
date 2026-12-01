@@ -63,6 +63,51 @@
 
 body {
   margin: 0;
+  min-height: 100svh;
+  background: var(--color-bg-peach);
+}
+
+.appContent {
+  flex: 1;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.appScreen {
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+.appScreen--peach-to-pink {
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-peach),
+    var(--color-light-pink)
+  );
+}
+
+.appScreen--pink-to-peach {
+  background: linear-gradient(
+    to bottom,
+    var(--color-light-pink),
+    var(--color-bg-peach)
+  );
+}
+
+.appScreen--peach-to-green {
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-peach),
+    var(--color-bg-green)
+  );
+}
+
+.appScreen--green-to-peach {
+  background: linear-gradient(
+    to bottom,
+    var(--color-bg-green),
+    var(--color-bg-peach)
+  );
 }
 
 h1,
@@ -107,4 +152,23 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+.navBar {
+  background: var(--color-bg-peach);
+  position: sticky;
+  top: 0;
+  display: inline-grid;
+  width: 100vw;
+  box-sizing: border-box;
+  padding: 0px 10px;
+  row-gap: 10px;
+  grid-template-rows: repeat(1,fit-content(100%));
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-auto-flow: row;
+}
+
+.navBar .logo {
+  width: 120px;
+  height: auto;
 }

@@ -1,12 +1,21 @@
-import { useState } from 'react'
 import './App.css'
 import NavBar from './components/NavBar';
 
 function App() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-slate-900 text-white">
+    <div className="flex min-h-screen flex-col items-center">
       <NavBar/>
-      <h1 className="text-3xl font-bold text-blue-400">Tailwind is working!</h1>
+      <main className="appContent">
+        <section className="appScreen appScreen--peach-to-pink">
+          <div>
+            
+          </div>
+          <h1 className="text-3xl font-bold text-blue-400">Tailwind is working!</h1>
+        </section>
+        <section className="appScreen appScreen--pink-to-peach"></section>
+        <section className="appScreen appScreen--peach-to-green"></section>
+        <section className="appScreen appScreen--green-to-peach"></section>
+      </main>
     </div>
   );
   // return (
