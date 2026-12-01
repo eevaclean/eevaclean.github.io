@@ -12,9 +12,9 @@ function App() {
           </div>
           <h1 className="text-3xl font-bold text-blue-400">Tailwind is working!</h1>
         </section>
-        <section className="appScreen appScreen--pink-to-peach"></section>
-        <section className="appScreen appScreen--peach-to-green"></section>
-        <section className="appScreen appScreen--green-to-peach"></section>
+        <section id="mission" className="appScreen appScreen--pink-to-peach"></section>
+        <section id="pricing" className="appScreen appScreen--peach-to-green"></section>
+        <section id="contact" className="appScreen appScreen--green-to-peach"></section>
       </main>
     </div>
   );
